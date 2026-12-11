@@ -1,0 +1,14 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "train": 1999,
+  "validation": 40,
+  "steps": 1000,
+  "trainable": 540672,
+  "gpu": "NVIDIA GeForce RTX 2060 SUPER",
+  "rank": 8,
+  "validation_loss_before": 0.24369862470775844,
+  "validation_loss_after": 0.0006311163748250692,
+  "seconds": 189.8
+}
