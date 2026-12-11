@@ -4,7 +4,7 @@
 
 [제출용 HWPX 결과보고서](report/법문답_프로젝트_결과보고서.hwpx)
 
-Hugging Face Docker Space를 사용하는 경우 GitHub Actions가 실행 파일, 검색 색인과 어댑터를 동기화한다. 개인 계정으로 CPU Basic에 새 Docker Space를 만들려면 PRO 구독이 필요하다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml) · [Hugging Face 배포 조건](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
+GitHub Actions는 Linux CPU 환경에서 민법 제4조 질의응답과 Streamlit 기동을 검사한다. Hugging Face Docker Space에 배포하려면 저장소의 Actions 시크릿에 `HF_TOKEN`을 등록하고 **Deploy Streamlit → Run workflow**를 실행한다. `DEPLOY_HF` 저장소 변수를 `true`로 설정하면 앱 변경 시 자동 배포한다. 개인 계정으로 CPU Basic에 새 Docker Space를 만들려면 PRO 구독이 필요하다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml) · [Hugging Face 배포 조건](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
 
 ## 바로 실행
 
