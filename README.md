@@ -4,7 +4,7 @@
 
 [제출용 HWPX 결과보고서](report/법문답_프로젝트_결과보고서.hwpx)
 
-공개 서버는 Hugging Face Spaces의 무료 CPU를 사용한다. `main`에 실행 코드나 색인, 어댑터 변경이 올라오면 GitHub Actions가 배포한다. 배포 중에는 작업 로그에서 빌드 상태를 확인할 수 있다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml)
+Hugging Face Docker Space를 사용하는 경우 GitHub Actions가 실행 파일, 검색 색인과 어댑터를 동기화한다. 개인 계정으로 CPU Basic에 새 Docker Space를 만들려면 PRO 구독이 필요하다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml) · [Hugging Face 배포 조건](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
 
 ## 바로 실행
 
