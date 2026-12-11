@@ -1,0 +1,40 @@
+{
+  "source": {
+    "kind": "guide",
+    "law": "한국저작권위원회",
+    "article": "생성형 인공지능 활용 저작물의 저작권 등록 안내서",
+    "part": 0,
+    "linked_law": "저작권법",
+    "linked_article": "제2조",
+    "linked_item": "1",
+    "published": "2025.06",
+    "url": "https://www.copyright.or.kr/information-materials/publication/research-report/download.do?brdctsno=54253&brdctsfileno=25590"
+  },
+  "notes": [
+    {
+      "heading": "AI 생성 콘텐츠의 저작권과 사람의 창작적 기여",
+      "page": 13,
+      "end": 14,
+      "text": "AI가 자동으로 만든 콘텐츠에 사람의 창작적 표현이 없다면 그 결과물 자체는 한국에서 저작권 보호를 받기 어렵습니다. 사람이 그림이나 글을 직접 고치거나 여러 결과물을 창의적으로 선택·배열했다면, 그 사람이 새롭게 표현한 부분은 보호될 수 있습니다.",
+      "topics": "생성형 인공지능이 그린 그림·이미지·글의 저작권 유무, 저작자는 누구인지, 사람의 수정·편집과 저작권 보호 범위"
+    },
+    {
+      "heading": "프롬프트 입력과 저작자 인정",
+      "page": 19,
+      "end": 19,
+      "text": "프롬프트에 아이디어나 지시를 입력했다는 사실만으로 결과물에 대한 창작적 기여를 인정받기는 어렵습니다. 판단할 때는 사람이 결과물의 구체적인 표현을 얼마나 정하고 통제했는지 살펴봅니다.",
+      "topics": "프롬프트만 입력한 이용자의 창작적 기여"
+    },
+    {
+      "article": "생성형 인공지능 결과물에 의한 저작권 분쟁 예방 안내서",
+      "heading": "AI가 만든 이미지와 기존 그림 사이의 저작권 침해 판단",
+      "page": 33,
+      "end": 35,
+      "linked_article": "제16조",
+      "linked_item": "",
+      "url": "https://www.copyright.or.kr/information-materials/publication/research-report/download.do?brdctsno=54252&brdctsfileno=25589",
+      "text": "AI로 만든 그림이나 글도 타인의 저작권을 침해할 수 있습니다. 기존 작품을 바탕으로 만들었는지와, 보호받는 구체적 표현이 실질적으로 비슷한지를 함께 살펴봅니다. 개별 결과물의 침해 여부나 손해배상 책임은 원본과 이용 경위 등을 확인해야 판단할 수 있습니다.",
+      "topics": "다른 사람의 기존 작품을 베낀 경우, 무단 복제, 손해배상과 저작권 침해"
+    }
+  ]
+}

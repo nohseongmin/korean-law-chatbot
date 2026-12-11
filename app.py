@@ -10,7 +10,7 @@ from engine import source_label
 from retrieval import MAX_QUESTION
 
 st.set_page_config(page_title="법문답 · 생활법령 챗봇", page_icon="📖", layout="centered")
-SAMPLES = ["민법에서 성년은 몇 살인가요?", "근로기준법 제54조의 휴게시간은 어떻게 정하나요?",
+SAMPLES = ["AI가 만든 콘텐츠에도 저작권이 있나요?", "민법에서 성년은 몇 살인가요?", "근로기준법 제54조의 휴게시간은 어떻게 정하나요?",
            "주택임대차보호법 제4조에서 2년 미만 계약은 어떻게 정하나요?"]
 
 
@@ -23,11 +23,16 @@ def show_reply(reply):
     st.text(reply["answer"])
     st.caption(reply["mode"])
     for i, row in enumerate(reply["sources"]):
-        with st.expander(("답변 근거 · " if i == 0 else "관련 근거 · ") + source_label(row), expanded=(i == 0)):
+        prefix = "후보 근거 · " if reply["mode"] == "추가 확인" else ("답변 근거 · " if i == 0 else "관련 근거 · ")
+        with st.expander(prefix + source_label(row), expanded=(i == 0)):
             st.text(row["text"])
-            date = datetime.strptime(row["effective"], "%Y%m%d").strftime("%Y.%m.%d")
-            st.caption(f"시행 {date}  ·  PDF {row['page']}–{row['end']}쪽")
-            st.link_button("국가법령정보센터 PDF 열기", row["url"])
+            if row.get("kind") == "guide":
+                st.caption(f"{row['article']} · 발행 {row['published']} · PDF {row['page']}–{row['end']}쪽")
+                st.link_button("한국저작권위원회 안내서 열기", row["url"])
+            else:
+                date = datetime.strptime(row["effective"], "%Y%m%d").strftime("%Y.%m.%d")
+                st.caption(f"시행 {date}  ·  조·항 수록 PDF {row['page']}–{row['end']}쪽")
+                st.link_button("국가법령정보센터 PDF 열기", row["url"])
 
 
 st.title("법문답")

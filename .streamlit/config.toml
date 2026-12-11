@@ -1,15 +1,5 @@
-[theme]
-base = "light"
-primaryColor = "#17564A"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F1F5F3"
-textColor = "#172B29"
-
 [browser]
 gatherUsageStats = false
-
-[client]
-toolbarMode = "minimal"
 
 [server]
 address = "127.0.0.1"

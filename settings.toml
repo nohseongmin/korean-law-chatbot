@@ -10,3 +10,11 @@ revision = "7ae557604adf67be50417f59c2c2f167def9a775"
 seed = 42
 learning_rate = 0.00025
 max_tokens = 384
+
+[retrieval]
+name = "intfloat/multilingual-e5-small"
+revision = "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+max_tokens = 512
+batch_size = 24
+reranker = "Dongjin-kr/ko-reranker"
+reranker_revision = "8c2ab1a833734491fd3158164dd2b7d8b28e071c"

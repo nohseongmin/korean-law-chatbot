@@ -11,8 +11,11 @@ SYSTEM = "한국어 법령 도우미입니다. 질문에 답하는 문장을 제
 
 
 def source_label(row):
+    if row.get("kind") == "guide":
+        return f"{row['law']} · {row['heading']}"
     part = f" 제{row['part']}항" if row["part"] else ""
-    return f"{row['law']} {row['article']}{part}({row['heading']})"
+    item = f" 제{row['item']}호" if row.get("item") else ""
+    return f"{row['law']} {row['article']}{part}{item}({row['heading']})"
 
 
 def sentences(text):
