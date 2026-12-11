@@ -1,0 +1,39 @@
+name: Deploy Streamlit
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.py'
+      - 'requirements.txt'
+      - 'settings.toml'
+      - '.streamlit/**'
+      - 'model/adapter/**'
+      - 'data/*.json'
+      - 'data/passages.jsonl'
+      - 'data/semantic.npz'
+      - 'Dockerfile'
+      - 'deploy/**'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-streamlit
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install huggingface_hub==0.36.2
+      - name: Publish public Docker Space
+        run: python deploy/publish.py
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
