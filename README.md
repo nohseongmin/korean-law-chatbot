@@ -4,6 +4,8 @@
 
 [제출용 HWPX 결과보고서](report/법문답_프로젝트_결과보고서.hwpx)
 
+공개 서버는 Hugging Face Spaces의 무료 CPU를 사용한다. `main`에 실행 코드나 색인, 어댑터 변경이 올라오면 GitHub Actions가 배포한다. 배포 중에는 작업 로그에서 빌드 상태를 확인할 수 있다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml)
+
 ## 바로 실행
 
 이 프로젝트를 만든 Windows PC에서는 **실행.cmd**를 열면 된다. 다른 PC에서는 Python 3.12 가상환경을 준비하고 아래 명령을 프로젝트 루트에서 실행한다. 첫 질문을 처리할 때 Hugging Face에서 기본 언어 모델, 의미 검색 모델과 한국어 재정렬 모델을 내려받는다. 법령 PDF, 검색 벡터와 학습된 LoRA 어댑터는 저장소에 포함되어 있다.
