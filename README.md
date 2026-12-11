@@ -4,8 +4,6 @@
 
 [제출용 HWPX 결과보고서](report/법문답_프로젝트_결과보고서.hwpx)
 
-GitHub Actions는 Linux CPU 환경에서 민법 제4조 질의응답과 Streamlit 기동을 검사한다. Hugging Face Docker Space에 배포하려면 저장소의 Actions 시크릿에 `HF_TOKEN`을 등록하고 **Deploy Streamlit → Run workflow**를 실행한다. `DEPLOY_HF` 저장소 변수를 `true`로 설정하면 앱 변경 시 자동 배포한다. 개인 계정으로 CPU Basic에 새 Docker Space를 만들려면 PRO 구독이 필요하다. [배포 기록](https://github.com/nohseongmin/korean-law-chatbot/actions/workflows/deploy.yml) · [Hugging Face 배포 조건](https://huggingface.co/docs/huggingface_hub/guides/manage-spaces)
-
 ## 바로 실행
 
 이 프로젝트를 만든 Windows PC에서는 **실행.cmd**를 열면 된다. 다른 PC에서는 Python 3.12 가상환경을 준비하고 아래 명령을 프로젝트 루트에서 실행한다. 첫 질문을 처리할 때 Hugging Face에서 기본 언어 모델, 의미 검색 모델과 한국어 재정렬 모델을 내려받는다. 법령 PDF, 검색 벡터와 학습된 LoRA 어댑터는 저장소에 포함되어 있다.
